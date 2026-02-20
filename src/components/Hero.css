@@ -1,0 +1,45 @@
+/* HeroSlider.css */
+
+.swiper {
+  width: 100%;
+  height: 700px; /* fixed desktop height for slider */
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  width: 10%;
+  height: auto;     /* maintain aspect ratio */
+  max-height: 400px;
+  object-fit: contain; 
+}
+
+/* Optional: Style navigation arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  color: white;          /* arrows color */
+  background-color: rgba(0,0,0,0.3); /* semi-transparent bg */
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background-color: rgba(0,0,0,0.6);
+}
+
+
+
+.swiper-pagination-bullet {
+  background: white;
+  opacity: 0.8;
+}
+
+.swiper-pagination-bullet-active {
+  background: crimson;
+  opacity: 1;
+}
